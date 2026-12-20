@@ -439,10 +439,6 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 | 17 | BGP sessions seen from PE-1 and PE-2 | Neighbor 4.4.4.4 up | ➖ Not captured | – |
 | 18 | Customer_B route targets (200:1) | Import and export 200:1 | ➖ Not captured | – |
 | 19 | Customer_A routing table on PE-1 | No Customer_B routes | ➖ Not captured | – |
-| 20 | PE-2 to CE2 and PE-3 to CE3 ping inside the VRF | 5/5 replies | ➖ Not captured | – |
-| 21 | Customer B cannot reach Customer A (from CE2) | 0% success | ➖ Not captured | – |
-| 22 | CE2, CE3 and CE4 interface output | Planned addressing | ➖ Not captured | – |
-| 23 | Running configurations and BGP configuration on P-Core | Matches the design | ➖ Not captured | – |
 
 ---
 
