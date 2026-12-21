@@ -229,14 +229,14 @@ ip ssh source-interface Loopback0
 
 Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
-![PROVIDER CORE](https://img.shields.io/badge/03.1-PROVIDER%20CORE-334155?style=for-the-badge&labelColor=9D174D)
+### Provider core
 
 <p align="center">
   <img src="images/02-pcore-ip-interface-brief.png" alt="P-Core interfaces" width="95%">
 </p>
 <p align="center"><em>Figure 02 · P-Core: Gi0/0, Gi0/1 and Gi0/2 are up/up on 10.12.1.2, 10.23.1.2 and 10.34.1.2. Loopback0 is 1.1.1.1. Gi0/3 is unassigned and administratively down.</em></p>
 
-![CUSTOMER EDGE](https://img.shields.io/badge/03.2-CUSTOMER%20EDGE-334155?style=for-the-badge&labelColor=9D174D)
+### Customer edge
 
 <p align="center">
   <img src="images/03-ce1-ip-interface-brief.png" alt="CE1 interfaces" width="95%">
@@ -249,14 +249,14 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
 ![bar](https://img.shields.io/badge/04-OSPF%20UNDERLAY-1E3A5F?style=for-the-badge&labelColor=EC4899)
 
-![OSPF NEIGHBORS](https://img.shields.io/badge/04.1-OSPF%20NEIGHBORS-334155?style=for-the-badge&labelColor=9D174D)
+### OSPF neighbors
 
 <p align="center">
   <img src="images/04-pcore-ospf-neighbors.png" alt="OSPF neighbors" width="95%">
 </p>
 <p align="center"><em>Figure 04 · P-Core has three OSPF neighbors in FULL/BDR state: 4.4.4.4 on Gi0/2, 3.3.3.3 on Gi0/1 and 2.2.2.2 on Gi0/0.</em></p>
 
-![UNDERLAY ROUTES ON PE-3](https://img.shields.io/badge/04.2-UNDERLAY%20ROUTES%20ON%20PE--3-334155?style=for-the-badge&labelColor=9D174D)
+### Underlay routes on PE-3
 
 <p align="center">
   <img src="images/05-pe3-ip-route-underlay.png" alt="PE-3 underlay routes" width="95%">
@@ -269,7 +269,7 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
 ![bar](https://img.shields.io/badge/05-LDP%20AND%20LABEL%20SWITCHING-1E3A5F?style=for-the-badge&labelColor=EC4899)
 
-![LDP SESSIONS AND MPLS INTERFACES](https://img.shields.io/badge/05.1-LDP%20SESSIONS%20AND%20MPLS%20INTERFACES-334155?style=for-the-badge&labelColor=9D174D)
+### LDP sessions and MPLS interfaces
 
 <p align="center">
   <img src="images/06-pcore-ldp-neighbors.png" alt="LDP neighbors" width="95%">
@@ -281,14 +281,14 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 </p>
 <p align="center"><em>Figure 07 · <code>show mpls interfaces</code> on P-Core: Gi0/0, Gi0/1 and Gi0/2 run LDP and are operational.</em></p>
 
-![LABEL TABLE ON PE-1](https://img.shields.io/badge/05.2-LABEL%20TABLE%20ON%20PE--1-334155?style=for-the-badge&labelColor=9D174D)
+### Label table on PE-1
 
 <p align="center">
   <img src="images/08-pe1-mpls-forwarding-table.png" alt="PE-1 label forwarding table" width="95%">
 </p>
 <p align="center"><em>Figure 08 · PE-1 label table: outgoing label 17 for 3.3.3.3/32 and 18 for 4.4.4.4/32 toward 10.12.1.2. Entries marked [V] (labels 21 and 22) belong to the Customer_A VRF: 192.168.12.0/24 and 172.16.1.0/24 via 192.168.12.2.</em></p>
 
-![REACHABILITY AND LABELLED PATH](https://img.shields.io/badge/05.3-REACHABILITY%20AND%20LABELLED%20PATH-334155?style=for-the-badge&labelColor=9D174D)
+### Reachability and labelled path
 
 <p align="center">
   <img src="images/09-pe1-ping-pe3-loopback.png" alt="Ping PE-3 loopback" width="95%">
@@ -306,21 +306,21 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
 ![bar](https://img.shields.io/badge/06-VRFS%20AND%20MP--BGP%20VPNV4-1E3A5F?style=for-the-badge&labelColor=EC4899)
 
-![VRFS ON PE-3](https://img.shields.io/badge/06.1-VRFS%20ON%20PE--3-334155?style=for-the-badge&labelColor=9D174D)
+### VRFs on PE-3
 
 <p align="center">
   <img src="images/11-pe3-vrf-detail.png" alt="PE-3 VRFs" width="95%">
 </p>
 <p align="center"><em>Figure 11 · PE-3: <code>Customer_A</code> (RD 100:1) on Gi0/1 and <code>Customer_B</code> (RD 200:1) on Gi0/2. The detail for Customer_A shows import and export route target 100:1, "Old CLI format, supports IPv4 only" and per-prefix label allocation.</em></p>
 
-![VPNV4 SESSIONS](https://img.shields.io/badge/06.2-VPNV4%20SESSIONS-334155?style=for-the-badge&labelColor=9D174D)
+### VPNv4 sessions
 
 <p align="center">
   <img src="images/12-pe3-bgp-vpnv4-summary.png" alt="BGP VPNv4 summary" width="95%">
 </p>
 <p align="center"><em>Figure 12 · PE-3 in AS 100 with router ID 4.4.4.4: neighbors 2.2.2.2 and 3.3.3.3 are up (about 4 hours 49 minutes), each with 2 prefixes received.</em></p>
 
-![OVERLAPPING PREFIXES KEPT APART](https://img.shields.io/badge/06.3-OVERLAPPING%20PREFIXES%20KEPT%20APART-334155?style=for-the-badge&labelColor=9D174D)
+### Overlapping prefixes kept apart
 
 <p align="center">
   <img src="images/13-pe3-bgp-vpnv4-table.png" alt="BGP VPNv4 table" width="95%">
@@ -333,21 +333,21 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
 ![bar](https://img.shields.io/badge/07-CUSTOMER%20TABLES%20AND%20PE--CE%20PINGS-1E3A5F?style=for-the-badge&labelColor=EC4899)
 
-![CUSTOMER A ROUTING TABLE](https://img.shields.io/badge/07.1-CUSTOMER%20A%20ROUTING%20TABLE-334155?style=for-the-badge&labelColor=9D174D)
+### Customer A routing table
 
 <p align="center">
   <img src="images/14-pe3-vrf-customer-a-routes.png" alt="Customer A VRF routes" width="95%">
 </p>
 <p align="center"><em>Figure 14 · <code>show ip route vrf Customer_A</code> on PE-3: 172.16.1.0 and 192.168.12.0/24 by BGP via 2.2.2.2, 172.16.2.0 by static route via 192.168.36.2, and 192.168.36.0/24 connected on Gi0/1.</em></p>
 
-![CUSTOMER B ROUTING TABLE](https://img.shields.io/badge/07.2-CUSTOMER%20B%20ROUTING%20TABLE-334155?style=for-the-badge&labelColor=9D174D)
+### Customer B routing table
 
 <p align="center">
   <img src="images/15-pe3-vrf-customer-b-routes.png" alt="Customer B VRF routes" width="95%">
 </p>
 <p align="center"><em>Figure 15 · <code>show ip route vrf Customer_B</code> on PE-3: 172.16.1.0 and 192.168.24.0/24 by BGP via 3.3.3.3, 172.16.2.0 by static route via 192.168.47.2, and 192.168.47.0/24 connected on Gi0/2. No Customer A subnet is present.</em></p>
 
-![PE-CE PINGS INSIDE THE VRF](https://img.shields.io/badge/07.3-PE--CE%20PINGS%20INSIDE%20THE%20VRF-334155?style=for-the-badge&labelColor=9D174D)
+### PE-CE pings inside the VRF
 
 <p align="center">
   <img src="images/16-pe1-ping-vrf-customer-a.png" alt="PE-1 VRF ping" width="95%">
@@ -365,7 +365,7 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
 ![bar](https://img.shields.io/badge/08-VPN%20LABEL%20STACK-1E3A5F?style=for-the-badge&labelColor=EC4899)
 
-![TWO LABELS ON PE-1](https://img.shields.io/badge/08.1-TWO%20LABELS%20ON%20PE--1-334155?style=for-the-badge&labelColor=9D174D)
+### Two labels on PE-1
 
 <p align="center">
   <img src="images/18-pe1-cef-label-stack.png" alt="CEF label stack" width="95%">
@@ -378,14 +378,14 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
 ![bar](https://img.shields.io/badge/09-SAME%20IP%20DIFFERENT%20CUSTOMER-1E3A5F?style=for-the-badge&labelColor=EC4899)
 
-![CUSTOMER A LANDS ON CE3](https://img.shields.io/badge/09.1-CUSTOMER%20A%20LANDS%20ON%20CE3-334155?style=for-the-badge&labelColor=9D174D)
+### Customer A lands on CE3
 
 <p align="center">
   <img src="images/19-ce1-ssh-ce3-hq.png" alt="CE1 SSH to CE3" width="95%">
 </p>
 <p align="center"><em>Figure 19 · CE1-CustA-Branch runs <code>ssh -v 2 -l admin 172.16.2.1</code>. After login the prompt is <code>CE3-CustA-HQ#</code>. The password is not visible on screen.</em></p>
 
-![CUSTOMER B LANDS ON CE4](https://img.shields.io/badge/09.2-CUSTOMER%20B%20LANDS%20ON%20CE4-334155?style=for-the-badge&labelColor=9D174D)
+### Customer B lands on CE4
 
 <p align="center">
   <img src="images/20-ce2-ssh-ce4-hq.png" alt="CE2 SSH to CE4" width="95%">
@@ -398,14 +398,14 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 
 ![bar](https://img.shields.io/badge/10-ISOLATION%20AND%20CUSTOMER--BLIND%20CORE-1E3A5F?style=for-the-badge&labelColor=EC4899)
 
-![CUSTOMER A CANNOT REACH CUSTOMER B](https://img.shields.io/badge/10.1-CUSTOMER%20A%20CANNOT%20REACH%20CUSTOMER%20B-334155?style=for-the-badge&labelColor=9D174D)
+### Customer A cannot reach Customer B
 
 <p align="center">
   <img src="images/21-ce1-isolation-failed-pings.png" alt="Isolation test" width="95%">
 </p>
 <p align="center"><em>Figure 21 · From CE1 (Customer A), <code>ping 192.168.47.2</code> and <code>ping 192.168.24.2</code> both end with 0% success (0/5). The output pattern is <code>U.U.U</code>, a mix of "unreachable" replies and timeouts.</em></p>
 
-![THE CORE HOLDS NO CUSTOMER ROUTES](https://img.shields.io/badge/10.2-THE%20CORE%20HOLDS%20NO%20CUSTOMER%20ROUTES-334155?style=for-the-badge&labelColor=9D174D)
+### The core holds no customer routes
 
 <p align="center">
   <img src="images/22-pcore-no-customer-routes.png" alt="P-Core routing table" width="95%">
@@ -439,6 +439,10 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 | 17 | BGP sessions seen from PE-1 and PE-2 | Neighbor 4.4.4.4 up | ➖ Not captured | – |
 | 18 | Customer_B route targets (200:1) | Import and export 200:1 | ➖ Not captured | – |
 | 19 | Customer_A routing table on PE-1 | No Customer_B routes | ➖ Not captured | – |
+| 20 | PE-2 to CE2 and PE-3 to CE3 ping inside the VRF | 5/5 replies | ➖ Not captured | – |
+| 21 | Customer B cannot reach Customer A (from CE2) | 0% success | ➖ Not captured | – |
+| 22 | CE2, CE3 and CE4 interface output | Planned addressing | ➖ Not captured | – |
+| 23 | Running configurations and BGP configuration on P-Core | Matches the design | ➖ Not captured | – |
 
 ---
 
@@ -485,7 +489,7 @@ Figure numbers match the screenshot numbers (Figure 5 is `05-...png`).
 ```text
 mpls-l3vpn-carrier-infrastructure/
 ├── README.md
-└── images/ 22 numbered evidence picutres
+└── images/ 22 numbered evidence pictures
 ```
 
 ---
